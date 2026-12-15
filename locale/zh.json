@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "图表生成器",
+    "description": "新增 `chart` 工具，生成单一自包含交互式 HTML 文件。按需内联 ECharts（WebGL 3D 用 ECharts-GL、层级布局用 d3-hierarchy）。支持 SVG/Canvas 切换、缩放、框选、大数据渲染、明暗主题、option 编辑器，以及 PNG/SVG/JSON/HTML 导出。离线可用，任意浏览器直接打开。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

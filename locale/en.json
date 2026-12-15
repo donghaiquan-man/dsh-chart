@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Chart generator",
+    "description": "Adds a `chart` tool producing a single self-contained interactive HTML file. Inlines ECharts (plus ECharts-GL for WebGL 3D charts and d3-hierarchy for tidy tree layouts). Includes SVG/Canvas toggle, data zoom, brush, large-data rendering, light/dark themes, an option editor, and PNG/SVG/JSON/HTML export. Opens offline in any browser.",
+    "detail": "docs/DETAIL.md"
+  }
+}
