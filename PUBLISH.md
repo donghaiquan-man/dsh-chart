@@ -1,8 +1,27 @@
 # 发布到 DSH 插件市场 — 操作手册
 
-本目录已备好**全部发布物料**。本机 SSH key 已认证为 GitHub 用户
-`donghaiquan-man`（可 push），但**没有 GitHub API token**、**npm 未登录**、
-**没装 gh CLI**，所以最后几步需要你在网页/终端点几下。
+## ✅ 已完成（自动执行）
+
+- GitHub 仓库已创建并推送：`https://github.com/donghaiquan-man/dsh-chart`（30 个文件，topic 已加 `dsh-plugin`）
+- awesome-dsh-plugin 已 Fork，条目文件已提交到分支 `add-dsh-chart-entry`
+- PR 已提交：**#23211** https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/23211 （状态 open，CI 排队中）
+- 预构建 tgz 已打包，图标/截图/清单全部校验通过
+
+## ⏳ 待你手动（仅 npm 发布，可选）
+
+市场收录不依赖 npm；npm 只影响下载量显示。若想发布 npm 包，需要交互登录（本机无缓存 token，我无法代做）：
+
+```powershell
+npm login
+cd E:\deepseek-workspace\dsh-chart-publish
+npm publish --access public
+```
+
+仓库满 1 天后市场 CI 会自动重跑；PR 若有反馈会留在评论区。
+
+---
+
+以下为原始手册（供参考）。
 
 ## 已备好的物料
 
